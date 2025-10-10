@@ -69,6 +69,27 @@ docker compose up --build --scale worker-query=2 --scale worker-callback=2
 
 The 8Knot dashboard should be accessible on port 8080 (e.g. http://localhost:8080).
 
+#### Restart from scratch
+
+8Knot has a cache of the postgres database, if you want to restart the deployment from scratch you need to delete the corresponding volume.
+It doesn't appear to have a name, so after shutting down the 8Knot runtime (but keep Augur up to keep the volumes alive!) with
+
+```sh
+docker compose down
+```
+
+prune all the unused volume with
+
+```
+docker volume prune
+``` 
+
+and then you can restart the deployment with
+
+```sh
+docker compose up --build --scale worker-query=2 --scale worker-callback=2
+```
+
 ### Troubleshooting
 
 #### Entering the running containers
