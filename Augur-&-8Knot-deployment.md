@@ -111,3 +111,13 @@ augur github api-keys
 ```
 
 inside the `augur` container, see the section above for how to access it.
+
+#### Replace existing GitHub token
+
+To reset the GitHub tokens with a new one, you can enter inside the `augur` container in the Augur directory and use the command [`augur config`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/configure.html#augur-config)
+
+```
+augur config init --github-api-key ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+```
+
+where `ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` is the new GitHub token.  NOTE: this command will erase all previous tokens, is not good for _adding_ a new one.
