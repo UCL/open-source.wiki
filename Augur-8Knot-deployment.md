@@ -80,3 +80,13 @@ docker compose exec augur bash
 ```
 
 where `augur` is the name of the container you want to attach to (we used here the name of the main Augur container as an example).
+
+#### Check status of API keys
+
+To check the number of queries still available for the API keys available in the Augur deployment, you can run the command
+
+```
+augur github api-keys
+```
+
+inside the `augur` container, see the section above for how to access it.
