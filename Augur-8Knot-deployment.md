@@ -8,10 +8,11 @@
 ### Augur
 
 We use the [Docker compose deployment strategy](https://oss-augur.readthedocs.io/en/main/docker/quick-start.html).
-Clone the Git repository:
+Clone the Git repository and enter the directory:
 
 ```sh
 git clone https://github.com/UCL-ARC/augur
+cd augur
 ```
 
 Create the `.env` file as [explained in the documentation](https://oss-augur.readthedocs.io/en/main/docker/getting-started.html#docker-compose), populate the files `repos.csv` and `repo_groups.csv` as appropriate (see the docs about the commands [`augur db add-repo-groups`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/db.html#add-repo-groups) and [`augur db add-repos`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/db.html#add-repos) for more information) and then you can start the deployment with
@@ -22,13 +23,42 @@ docker compose up --build
 
 The Augur dashboard should be accessible on port 5002 (e.g. http://localhost:5002), while the Flower dashboard for debugging the data collection is on port 5555 (e.g. http://localhost:5555).
 
+#### Restart from scratch
+
+If you need to restart from scratch, take down the runtime with <kbd>Ctrl</kbd>+<kbd>Ctrl</kbd> in the shell running the command `docker compose up`, in any case in the top-level directory of the Augur repo run also the command
+
+```sh
+docker compose down
+```
+
+This however won't remove the volume where the database was saved, to do that run the command
+
+```sh
+docker volume rm augur_augurpostgres
+```
+
+After this, you can run again
+
+```sh
+docker compose up --build
+```
+
+to rebuild the runtime.
+If you want to rebuild from a complete clean state, ignoring Docker's build cache you can use instead
+
+```sh
+docker compose build --no-cache
+docker compose up
+```
+
 ### 8Knot
 
 Also in this case we'll use the Docker compose deployment strategy, connecting to the Augur deployment used for the backedn.
-Clone the Git repository:
+Clone the Git repository and enter the directory:
 
 ```sh
 git clone https://github.com/UCL-ARC/8Knot
+cd 8Knot
 ```
 
 Create the `.env` file as [explained in the README](https://github.com/oss-aspen/8Knot/blob/abf4cc335f267ace6d5c37a0e149d9e742d9cb25/README.md#credentials) and then you can start the runtime with
@@ -38,3 +68,15 @@ docker compose up --build --scale worker-query=2 --scale worker-callback=2
 ```
 
 The 8Knot dashboard should be accessible on port 8080 (e.g. http://localhost:8080).
+
+### Troubleshooting
+
+#### Entering the running containers
+
+If you need to enter the running containers for debugging purposes, in the directory containing the docker compose YAML filw declaring the container you want to enter, run the command
+
+```sh
+docker compose exec augur bash
+```
+
+where `augur` is the name of the container you want to attach to (we used here the name of the main Augur container as an example).
