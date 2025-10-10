@@ -90,9 +90,9 @@ and then you can restart the deployment with
 docker compose up --build --scale worker-query=2 --scale worker-callback=2
 ```
 
-### Troubleshooting
+## Troubleshooting
 
-#### Entering the running containers
+### Entering the running containers
 
 If you need to enter the running containers for debugging purposes, in the directory containing the docker compose YAML filw declaring the container you want to enter, run the command
 
@@ -102,9 +102,9 @@ docker compose exec augur bash
 
 where `augur` is the name of the container you want to attach to (we used here the name of the main Augur container as an example).
 
-#### Interacting with the Augur database
+### Interacting with the Augur database
 
-##### GUI
+#### GUI
 
 If you have access to a screen connected to the machine hosting the service, or you can forward graphical interface, you may find it useful to use GUIs for interacting with the Augur database.
 There are multiple graphical interfaces for accessing a Postgres database, one that we found nice is [DBeaver](https://dbeaver.io/).
@@ -119,7 +119,7 @@ After [installing it](https://dbeaver.io/), start DBeaver and create a new conne
 and then connect.
 Now you should be able to explore the `augur` database.
 
-##### Terminal
+#### Terminal
 
 Enter the `augur` container as explained above and run the command
 
@@ -129,7 +129,7 @@ psql -U augur -h augur-db -p 5432 -d augur
 
 You will be prompted for the password, which you can find in your `.env` file, and then in the postgres shell you can run `\c augur` to connect to the `augur` database.
 
-#### Check status of API keys
+### Check status of API keys
 
 To check the number of queries still available for the API keys available in the Augur deployment, you can run the command
 
@@ -139,7 +139,7 @@ augur github api-keys
 
 inside the `augur` container, see the section above for how to access it.
 
-#### Replace existing GitHub tokens
+### Replace existing GitHub tokens
 
 To replace all the GitHub tokens with a new one, you can enter inside the `augur` container in the Augur directory and use the command [`augur config`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/configure.html#augur-config)
 
