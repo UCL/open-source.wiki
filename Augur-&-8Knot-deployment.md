@@ -78,17 +78,25 @@ It doesn't appear to have a name, so after shutting down the 8Knot runtime (but 
 docker compose down
 ```
 
-prune all the unused volume with
+and delete the postgres cache volume with
 
 ```
-docker volume prune
-``` 
+docker volume rm 8knot_postgres-cache
+```
 
 and then you can restart the deployment with
 
 ```sh
 docker compose up --build --scale worker-query=2 --scale worker-callback=2
 ```
+
+If you have the impression the postgres cache is still stale, there's an unnamed volume which is used, to remove that you have to either figure out its label, or you can prune all the unused volume with
+
+```
+docker volume prune
+``` 
+
+and rebuild the runtime once again.
 
 ## Troubleshooting
 
