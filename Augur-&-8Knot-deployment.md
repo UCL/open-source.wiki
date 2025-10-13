@@ -147,12 +147,26 @@ augur github api-keys
 
 inside the `augur` container, see the section above for how to access it.
 
-### Replace existing GitHub tokens
+### Add GitHub tokens
 
-To replace all the GitHub tokens with a new one, you can enter inside the `augur` container in the Augur directory and use the command [`augur config`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/configure.html#augur-config)
+#### Replace existing GitHub tokens
+
+There a simple command to replace all the GitHub tokens with a new: enter inside the `augur` container in the Augur directory and use the command [`augur config`](https://oss-augur.readthedocs.io/en/main/getting-started/command-line-interface/configure.html#augur-config)
 
 ```
 augur config init --github-api-key ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
 where `ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` is the new GitHub token.  NOTE: this command will erase all previous tokens, is not good for simply _adding_ a new one.
+
+#### Add multiple tokens
+
+Alternatively, you can add more keys to your Augur deployment, to potentially speed up data collection in case your key is running out of queries (check it with `augur github api-keys` as explained above) by entering the `augur` container and connect to the database (`psql -U augur -h augur-db -p 5432 -d augur`) and run commands like
+
+```sql
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1018, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1020, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1021, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
+```
+
+You'll need to replace the `GIVE A NAME`s with labels for the keys, and `YOUR CLASSIC GITHUB API TOKEN`s with the the GitHub tokens.
