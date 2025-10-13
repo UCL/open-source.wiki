@@ -169,5 +169,5 @@ INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key
 INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1020, 'label3', '0', '0', 'ghp_ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ', '0', NULL, 'github');
 ```
 
-You'll need to replace the `label*`s with labels for the keys, and the `ghp_*`s with the the GitHub tokens.
-You may also need to replace the IDs `1018`, `1019`, `1020` if there are already keys with those IDs in the table.
+You'll need to replace the `label*`s with labels for the tokens, and the `ghp_*`s with the GitHub tokens.
+You may also need to replace the IDs `1018`, `1019`, `1020` if there are already tokens with those IDs in the table.
