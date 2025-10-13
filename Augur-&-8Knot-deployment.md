@@ -164,9 +164,10 @@ where `ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` is the new GitHub token.  NOTE:
 Alternatively, you can add more keys to your Augur deployment, to potentially speed up data collection in case your key is running out of queries (check it with `augur github api-keys` as explained above) by entering the `augur` container and connect to the database (`psql -U augur -h augur-db -p 5432 -d augur`) and run commands like
 
 ```sql
-INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1018, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
-INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1020, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
-INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1021, 'GIVE A NAME', '0', '0', 'YOUR CLASSIC GITHUB API TOKEN', '0', NULL, 'github');
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1018, 'label1', '0', '0', 'ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX', '0', NULL, 'github');
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1019, 'label2', '0', '0', 'ghp_YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY', '0', NULL, 'github');
+INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key", "consumer_secret", "access_token", "access_token_secret", "repo_directory", "platform") VALUES (1020, 'label3', '0', '0', 'ghp_ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ', '0', NULL, 'github');
 ```
 
-You'll need to replace the `GIVE A NAME`s with labels for the keys, and `YOUR CLASSIC GITHUB API TOKEN`s with the the GitHub tokens.
+You'll need to replace the `label*`s with labels for the keys, and the `ghp_*`s with the the GitHub tokens.
+You may also need to replace the IDs `1018`, `1019`, `1020` if there are already keys with those IDs in the table.
