@@ -114,7 +114,7 @@ where `augur` is the name of the container you want to attach to (we used here t
 
 #### GUI
 
-If you have access to a screen connected to the machine hosting the service, or you can forward graphical interface, you may find it useful to use GUIs for interacting with the Augur database.
+If you have access to a screen connected to the machine hosting the service, or you can forward the port on which the database is served, you may find it useful to use GUIs for interacting with the Augur database.
 There are multiple graphical interfaces for accessing a Postgres database, one that we found nice is [DBeaver](https://dbeaver.io/).
 After [installing it](https://dbeaver.io/), start DBeaver and create a new connection with the following properties:
 
@@ -126,6 +126,14 @@ After [installing it](https://dbeaver.io/), start DBeaver and create a new conne
 
 and then connect.
 Now you should be able to explore the `augur` database.
+
+If you're running the deployment on a remote machine, you will need to forward the 5432 port with a command like
+
+```
+ssh -L 5432:127.0.0.1:5432 <REMOTE_HOST>
+```
+
+where `<REMOTE_HOST>` is the remote host where the deployment is running.
 
 #### Terminal
 
