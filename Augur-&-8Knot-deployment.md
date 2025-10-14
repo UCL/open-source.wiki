@@ -147,6 +147,9 @@ augur github api-keys
 
 inside the `augur` container, see the section above for how to access it.
 
+> [!NOTE]
+> To run the `augur` command your working directory must be `/augur`.
+
 ### Add GitHub tokens
 
 #### Replace existing GitHub tokens
@@ -157,7 +160,13 @@ There a simple command to replace all the GitHub tokens with a new: enter inside
 augur config init --github-api-key ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 ```
 
-where `ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` is the new GitHub token.  NOTE: this command will erase all previous tokens, is not good for simply _adding_ a new one.
+where `ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX` is the new GitHub token.
+
+> [!NOTE]
+> To run the `augur` command your working directory must be `/augur`.
+
+> [!NOTE]
+> This command will erase all previous tokens, is not good for simply _adding_ a new one.
 
 #### Add multiple tokens
 
