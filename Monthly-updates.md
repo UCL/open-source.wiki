@@ -12,9 +12,9 @@
   - Augur and Grimoire are tracking many more organisations and repositories
 - Update on business case progress
   - [Skeleton uploaded](https://github.com/UCL/open-source/blob/main/ospo/documents/business-case.md), now we need to fill the gaps
-    - what we contribute to
-    - how we push for OS vs Closed source
-    - Deliver IT systems reliable on OS
+    - making a list of what OSS we created or contribute to
+    - how we push for OSS vs Closed source in the products we use as UCL
+    - Deliver IT systems reliably on OSS - long-term culture change in procurement thinking
 - Update from CHAOSS or CURIOSS calls
   - CHAOSS
     - OSPO: discussion about complexity and criticality of projects.
