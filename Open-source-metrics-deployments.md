@@ -1,0 +1,1 @@
+We have deployed both CHAOSS metrics tools: Augur/8Knot and GrimoireLab.
