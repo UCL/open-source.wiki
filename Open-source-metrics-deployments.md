@@ -1,7 +1,15 @@
+We have experimented with both CHAOSS metrics dashboards. 
+Here are our deployment notes for deploying them for the UCL repositories on @UCL-ARC systems.
+
+# Common
+
 ## Requirements
 
 * [Docker](https://www.docker.com/), including `docker compose` (on Linux distributions it may be a separate package than base Docker)
 * [Git](https://git-scm.com/)
+
+
+# Augur & 8Knot
 
 ## Deployment
 
@@ -31,7 +39,7 @@ If you need to restart from scratch, take down the runtime with <kbd>Ctrl</kbd>+
 docker compose down
 ```
 
-This however won't remove the volume where the database was saved, to do that run the command
+This however, won't remove the volume where the database was saved, to do that run the command
 
 ```sh
 docker volume rm augur_augurpostgres
