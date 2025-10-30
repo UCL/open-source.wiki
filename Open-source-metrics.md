@@ -1,4 +1,4 @@
-We have experimented with both CHAOSS metrics dashboards. 
+We have experimented with both CHAOSS metrics dashboards: [Augur/8Knot](#augur-&-8knot) and [GrimoireLab](#grimoirelab). 
 Here are our deployment notes for deploying them for the UCL repositories on @UCL-ARC systems.
 
 # Common
@@ -7,7 +7,9 @@ Here are our deployment notes for deploying them for the UCL repositories on @UC
 
 * [Docker](https://www.docker.com/), including `docker compose` (on Linux distributions it may be a separate package than base Docker)
 * [Git](https://git-scm.com/)
-
+* Some kind of server
+   * We've hosted on Mosès Mac and on Condenser.
+   * For Condenser: connect to the UCL VPN and follow the Condenser documentation to create a VM with ~8 Cores, ~16GB RAM, and ~100GB volume. We've used Ubuntu, but Almalinux would probably work too.
 
 # Augur & 8Knot
 
@@ -196,3 +198,6 @@ INSERT INTO "augur_operations"."worker_oauth" ("oauth_id", "name", "consumer_key
 
 You'll need to replace the `label*`s with labels for the tokens, and the `ghp_*`s with the GitHub tokens.
 You may also need to replace the IDs `1018`, `1019`, `1020` if there are already tokens with those IDs in the table.
+
+# GrimoireLab
+
