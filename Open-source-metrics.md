@@ -201,3 +201,16 @@ You may also need to replace the IDs `1018`, `1019`, `1020` if there are already
 
 # GrimoireLab
 
+We follow the [getting started](https://chaoss.github.io/grimoirelab-tutorial/docs/getting-started/setup/) instructions and similar to Augur and 8Knot, use Docker compose.
+
+We have a fork to keep track of what's _actually_ deployed. 
+If you make changes, please keep the fork up-to-date with both upstream and the setup.
+
+```
+git clone https://github.com/UCL-ARC/grimoirelab
+cd grimoirelab
+```
+
+GrimoireLab is controlled by two files: the `setup.cfg` and the `projects.json`. The `projects.json` contains around 1k GitHub URLs for repos collected at the time of issue [open-source/#13](https://github.com/UCL/open-source/issues/13). It's a static list so you may need to update it or remove old projects. If you want to debug, @UCL/STIR and @neuroinformatics-unit/movement are good test candidates as they are actively developed and STIR has a long history.
+
+`setup.cfg` contains the GitHub API access token under the `[GitHub]` heading. It only accepts one API token and as far as we can see there's no way to have more than one. The token only needs `public_repo` permission but it needs to be a classic (not fine-grained) access token.
