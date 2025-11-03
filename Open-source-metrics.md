@@ -1,5 +1,9 @@
-We have experimented with both CHAOSS metrics dashboards: [Augur/8Knot](#augur-&-8knot) and [GrimoireLab](#grimoirelab). 
-Here are our deployment notes for deploying them for the UCL repositories on @UCL-ARC systems.
+1. We've deployed [GitHub Community Project's `org-metrics-dashboard`](https://github.com/github-community-projects/org-metrics-dashboard) with some @neuroinformatics-unit improvements to display some simple metrics about the open-source repos in @UCL and @UCL-ARC (@UCL-ISD currently broken).
+   - Deployed by GitHub actions on a `cron`.
+   - Publically available [here](http://github-pages.ucl.ac.uk/open-source-dashboard/).
+
+2. We have experimented with both CHAOSS metrics dashboards: [Augur/8Knot](#augur-&-8knot) and [GrimoireLab](#grimoirelab). 
+Here are our deployment notes for deploying them for the UCL repositories on ARC systems (i.e. Condenser).
 
 # Common
 
