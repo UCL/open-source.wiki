@@ -2,6 +2,40 @@
 ## November - 2025-11-26
 ### Agenda
 
+- Update on metrics from the OSPO seed project
+  - Sam presented to ISD on the 12th of November - ISD Change and Digital Showcase Demo. No engagement
+  - Metrics are still being running, and more repositories could be added.
+- Update on business case progress
+  - Very small progress so far. Added a section on the results from the seed project
+  - Planned to add an English linter on the repository (#64)
+- Update from CHAOSS or CURIOSS calls
+  - CHAOSS University Working Group:
+    - writing up a paper on the usefulness of OSPOs. Still a draft.
+  - CURIOSS: 
+    - Pathways working group created, David is on it. Starts next week when we decide what it will be focus on.
+  - Licenses and copyright notice question.
+    "How is suggested that Universities are credited on Copyright notices?"
+	Most of oss created in universities will have the name of the author, however that author may leave, whereas the IP is still kept by the University.  
+	We haven't received an answer from anyone yet, but some resources have been shared.  
+    Created issue #59  
+- FOSDEM plan
+  - stand
+    - we had decided to don't submit a proposal as UCL.  However, we've planned to make it a proposal as Soc of RSE and SSI combined. This was rejected.
+  - devroom committes:
+    - HPC devroom: Chris G. is a member now
+    - Open research: David has written offering ARC help. No response received yet.
+  - Deadlines to advertise:
+	- [Open research](https://research-fosdem.github.io/) - 2025-12-01 AOE
+    - [HPC, Big data and data science](https://hpc-bigdata-fosdem26.github.io/) - 2025-11-30 23:00 UTC
+    
+- Other updates
+  - Website and project board  
+    [Some changes on the website have been proposed](https://github.com/orgs/UCL/projects/90/views/1?query=sort%3Aupdated-desc+is%3Aopen&filterQuery=label%3Awebsite) and a new project board for the [business case (and peripheral items) created](https://github.com/orgs/UCL/projects/90?query=sort%3Aupdated-desc+is%3Aopen).
+
+
+
+
+
 ## October - 2025-10-29
 ### Agenda
 - Update on metrics from the OSPO seed project
