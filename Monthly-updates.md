@@ -7,7 +7,7 @@
   - Metrics are still being running, and more repositories could be added.
 - Update on business case progress
   - Very small progress so far. Added a section on the results from the seed project
-  - Planned to add an English linter on the repository ([#64](../../issues/64))
+  - Planned to add an English linter on the repository ([#64](../issues/64))
 - Update from CHAOSS or CURIOSS calls
   - CHAOSS University Working Group:
     - writing up a paper on the usefulness of OSPOs. Still a draft.
@@ -17,7 +17,7 @@
     "How is suggested that Universities are credited on Copyright notices?"
 	Most of oss created in universities will have the name of the author, however that author may leave, whereas the IP is still kept by the University.  
 	We haven't received an answer from anyone yet, but some resources have been shared.  
-    Created issue [#59](../../issues/59)  
+    Created issue [#59](../issues/59)  
 - FOSDEM plan
   - stand
     - we had decided to don't submit a proposal as UCL.  However, we've planned to make it a proposal as Soc of RSE and SSI combined. This was rejected.
