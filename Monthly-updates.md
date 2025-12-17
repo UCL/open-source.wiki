@@ -1,4 +1,29 @@
 # 2025
+## December 2025-12-17
+### Agenda
+
+- Update on metrics from the OSPO seed project
+  - Condenser down, so it's probably not running at the moment
+
+- Update on [business case progress](https://github.com/UCL/open-source/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen+label%3A%22business+case%22)
+
+  - Drafts for the definition of OSPO + list of activities
+  - Governance: probably to base on what we have on UCL and ask what other OSPOs do.
+  - [CERN OSPO has a good mandate](https://cds.cern.ch/record/2879995). With people from different groups
+
+
+- Update from CHAOSS or CURIOSS calls
+  - Working on the Pathways. Working throughout next day
+  - CURIOSS Gathering: Dublin 4-5 Feb. Dragon-zen style for our business case.
+
+- FOSDEM 
+  - Talks accepted: Mose, Matt, Connor, Miguel, Niko (x2)
+  - 15 going, 3 RID, 1 DataScience, 10 RSE, 1 NIU
+
+- Other updates
+  - Update of the front page
+  - [First good issue event as part of the CCMI CDT](https://github.com/UCL-ARC/good-first-issue-hackathons/tree/main/2025-12-030) went well.
+
 ## November - 2025-11-26
 ### Agenda
 
