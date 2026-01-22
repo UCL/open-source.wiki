@@ -1,3 +1,23 @@
+# 2026
+## January 2026-01-22
+### Agenda
+
+- Update on Metrics
+  - Condenser back on, Sam working on bringing back alive.
+  - Script for the opposite of Augur, Marx
+- Update on [business case progress](https://github.com/UCL/open-source/pulls?q=sort%3Aupdated-desc+is%3Apr+is%3Aopen+label%3A%22business+case%22)
+  - Draft completed. Awaiting reviews
+  - Send to panel on the 3rd of Feb; presented on 10th.
+- Update from CHAOSS or CURIOSS calls
+  - CURIOSS Gathering: Shared Business case with community as they offered to provide feedback. Meeting in two weeks
+  - CHAOSS: University WG being stopped in favour of CURIOSS calls.
+- FOSDEM 
+  - Next week
+- Other updates
+  - Latex User Group: Hackathon in mid-Feb to update latex templates to new branding
+  - Linux User Group: List of talks/events ready, need to provide dates. Possible collaboration with KCL (Digital Humanities) and SURF (Netherlands)
+ 
+
 # 2025
 ## December 2025-12-17
 ### Agenda
