@@ -1,4 +1,31 @@
 # 2026
+
+## February 2026-02-26
+### Agenda
+- Update on Metrics
+  - UCL-ARC organisation being an enterprise is producing problems for download metrics
+  - Augur is still not re-up but anticipating similar problems.
+- Update on Business Case
+  - Presented 3 weeks ago The office of open science and scholarship. No clear outcome from there
+  - To present to ISD in April to Ben Hine and Architects.
+- Update from CHAOSS or CURIOSS calls
+  - Sam is PIing a proposal for Augur/k8not RSMF
+  - DSACMS [sunsetting projects](https://dsacms.github.io/ospo-guide/outbound/archiving-repositories/).
+  - Data-science wg - onboard a maintainer checklist.
+  - CURIOSS: 
+    - [PyOpenSci](https://www.pyopensci.org/learn.html) training coming up soon
+    - [Teaching open source](https://teachingopensource.org/Main_Page)
+    - [foss-mentoring](https://github.com/floss-mentoring/floss-mentoring)
+- FOSDEM 
+  - Contacts 
+  - Summary talk at ARC Forum next Tuesday.
+- Other updates
+  - Latex User Group: Hackathon last week to update the branding. 
+  - Linux User Group: Accepted sustainable event 11/March, and LUG summer party in UCLEast in June with Slade.
+  - Tristan (CS): Will be sending a person to join us
+  - Lucy - how a PRISM can help? To meet with David and plan how to proceed.
+
+
 ## January 2026-01-22
 ### Agenda
 
