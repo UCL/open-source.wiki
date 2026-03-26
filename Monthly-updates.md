@@ -1,4 +1,18 @@
 # 2026
+## March 2026-03-26
+### Agenda
+
+- Update on metrics dashboards
+  - Augur/8knot and grimoire are up and running, though with some missing bits yet.
+  - To deploy the UCSC OBR tool (we don't calculate the metrics only to visualise)
+- Update on stakeholders mapping
+  - Spent time adding sticky to a RICE like board in MIRO, stakeholders vs activities.
+- Update on local events
+  - Linux User Group well attended, most of the people from SLADE
+- Update on network interactions (CHAOSS, CURIOSS, ...)
+  - ATI also part of CURIOSS 🎉
+- Other updates and community activities
+  - Nothing to report. We will try to pitch the OSPO to ISD after the Easter break.
 
 ## February 2026-02-26
 ### Agenda
